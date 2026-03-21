@@ -1,0 +1,20 @@
+{
+  "name": "hoteles",
+  "version": "1.0.0",
+  "description": "Proyecto de hoteles coursera",
+  "homepage": "https://bitbucket.org/reynams/hoteles#readme",
+  "bugs": {
+    "url": "https://bitbucket.org/reynams/hoteles/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://reynams-admin@bitbucket.org/reynams/hoteles.git"
+  },
+  "license": "ISC",
+  "author": "Reyna Melendez",
+  "type": "commonjs",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
