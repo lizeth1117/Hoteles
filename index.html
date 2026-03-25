@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
- 
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -15,7 +15,7 @@
 </head>
 
 <body>
- <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
     <a class="navbar-brand" href="#">Hoteles</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
       aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -67,45 +67,79 @@
 
   <!-- Lista de hoteles -->
   <div class="container my-5 d-flex flex-wrap gap-4">
+    <img class="img-fluid" src="imagenes/playa2.avif" alt="imagen responsive" style="width: 100%; height: 300px;">
+
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel Roma</h4>
-      <p>Hotel ubicado en pleno centro de Roma.</p>
+      <div class="card-header">OFERTA</div>
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
+      <div class="card-body">
+        <h4 class="card-title">Hotel Roma</h4>
+        <h5 class="card-subtitle text-muted">Italia</h5>
+        <p class="card-text">Hotel ubicado en pleno centro de Roma.</p>
+      </div>
+      <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
+    </div>
+
+
+
+    <div class="card card-hotel d-flex flex-column justify-content-center">
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
+      <div class="card-body">
+        <h4 class="card-title">Hotel Tegucigalpa</h4>
+        <h5 class="card-subtitle text-muted">Honduras</h5>
+        <p class="card-text">Hotel ubicado en pleno centro.</p>
+      </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel Tegucigalpa</h4>
-      <p>Hotel ubicado en pleno centro.</p>
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
+      <div class="card-body">
+
+        <h4 class="card-title">Hotel Panama</h4>
+        <h5 class="card-subtitle text-muted">Panama</h5>
+        <p class="card-text">Hotel ubicado en pleno centro de la ciudad de panama.</p>
+      </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel Panama</h4>
-      <p>Hotel ubicado en pleno centro de la ciudad de panama.</p>
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
+      <div class="card-body">
+        <h4 class="card-title">Hotel Rio de Janeiro</h4>
+        <h5 class="card-subtitle text-muted">Brazil</h5>
+        <p class="card-text">Hotel ubicado en pleno centro de Rio de Janeiro a metros de la playa.</p>
+      </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel Rio de Janeiro</h4>
-      <p>Hotel ubicado en pleno centro de Rio de Janeiro a metros de la playa.</p>
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
+      <div class="card-body">
+        <h4 class="card-title">Hotel Lima</h4>
+        <h5 class="card-subtitle text-muted">Peru</h5>
+        <p class="card-text">Hotel ubicado en pleno centro.</p>
+      </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel Lima</h4>
-      <p>Hotel ubicado en pleno centro.</p>
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
+      <div class="card-body">
+        <h4 class="card-title">Hotel Tokio</h4>
+        <h5 class="card-subtitle text-muted">Japon</h5>
+        <p class="card-text">Hotel ubicado en pleno centro.</p>
+      </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel Tokio</h4>
-      <p>Hotel ubicado en pleno centro.</p>
-      <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
-    </div>
-
-    <div class="card-hotel d-flex flex-column justify-content-center">
-      <h4>Hotel new york</h4>
-      <p>Hotel ubicado en pleno centro.</p>
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">S
+      <div class="card-body">
+        <h4 class="card-title">Hotel new york</h4>
+        <h5 class="card-subtitle text-muted">Estados Unidos.</h5>
+        <p class="card-text">Hotel ubicado en pleno centro.</p>
+      </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
   </div>
@@ -138,7 +172,7 @@
 
   <!-- Optional JavaScript -->
 
-   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 
