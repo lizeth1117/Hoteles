@@ -25,7 +25,7 @@
       <ul class="navbar-nav me-auto">
         <li class="nav-item active"><a class="nav-link" href="#">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="./about.html">Nosotros</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Precios</a></li>
+        <li class="nav-item"><a class="nav-link" href="./precios.html">Precios</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Términos y Condiciones</a></li>
         <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
       </ul>
@@ -47,23 +47,69 @@
   </div>
 
   <!-- Información de uso -->
+  <!-- BOTONES COLLAPSE -->
+  <div class="container my-4">
+    <div class="row">
+      <div class="col-sm-4">
+        <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#funciona"
+          aria-controls="multicollapse1">
+          Como funciona?</button>
+      </div>
+      <div class="col-sm-4">
+        <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#reserva"
+          aria-controls="multicollapse2">
+          Donde puedo reservar?</button>
+      </div>
+      <div class="col-sm-4">
+        <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#pago"
+          aria-controls="multicollapse3">
+          Como pago?</button>
+      </div>
+    </div>
+  </div>
+  <!-- contenido de botones collapse -->
   <div class="container">
     <div class="row text-center">
-      <div class="col-sm-4">
+      <div class="col-sm-4 collapse multi-collapse" id="funciona">
         <h3>¿Cómo funciona?</h3>
         <p>Buscá los hoteles de acuerdo a tu preferencia.</p>
       </div>
-      <div class="col-sm-4">
+      <div class="col-sm-4 collapse multi-collapse" id="reserva">
         <h3>¿Dónde puedo reservar?</h3>
         <p>Elegí la ciudad que te interese y luego realizá la reserva.</p>
       </div>
-      <div class="col-sm-4">
+      <div class="col-sm-4 collapse multi-collapse" id="pago">
         <h3>¿Cómo pago?</h3>
         <p>Utilizá tu tarjeta favorita.</p>
       </div>
     </div>
-    <hr>
   </div>
+  <hr>
+  <!--CAROUSEL-->
+  <div id="carouselControls" class="carousel slide container "style="max-width: 700px;" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class=" w-100 " src="imagenes/vec-italia.jpeg" alt="Primer slide">
+      </div>
+      <div class="carousel-item">
+        <img class=" w-100 " src="imagenes/vec-japon.jpeg" alt="Segundo slide">
+      </div>
+      <div class="carousel-item">
+        <img class=" w-100 " src="imagenes/vec-peru.jpeg" alt="Tercer slide">
+      </div>
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+
 
   <!-- Lista de hoteles -->
   <div class="container my-5 d-flex flex-wrap gap-4">
@@ -85,7 +131,8 @@
     <div class="card card-hotel d-flex flex-column justify-content-center">
       <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
       <div class="card-body">
-        <h4 class="card-title">Hotel Tegucigalpa</h4>
+        <h4 class="card-title" data-bs-toggle="tooltip" data-bs-placement="top"
+          title="Las primeras reservas cuentan con baleadas gratis">Hotel Tegucigalpa</h4>
         <h5 class="card-subtitle text-muted">Honduras</h5>
         <p class="card-text">Hotel ubicado en pleno centro.</p>
       </div>
@@ -100,7 +147,8 @@
         <h5 class="card-subtitle text-muted">Panama</h5>
         <p class="card-text">Hotel ubicado en pleno centro de la ciudad de panama.</p>
       </div>
-      <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
+      <button class="btn btn-primary btn-reserva " data-bs-toggle="popover" title="Vamos al Canal"><i
+          class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
@@ -110,7 +158,8 @@
         <h5 class="card-subtitle text-muted">Brazil</h5>
         <p class="card-text">Hotel ubicado en pleno centro de Rio de Janeiro a metros de la playa.</p>
       </div>
-      <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
+      <button class="btn btn-primary btn-reserva" data-bs-toggle="popover" title="ZAMBA!"><i
+          class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
@@ -120,7 +169,8 @@
         <h5 class="card-subtitle text-muted">Peru</h5>
         <p class="card-text">Hotel ubicado en pleno centro.</p>
       </div>
-      <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
+      <button class="btn btn-primary btn-reserva" data-bs-toggle="popover" title="Machu pichu"><i
+          class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
@@ -130,20 +180,54 @@
         <h5 class="card-subtitle text-muted">Japon</h5>
         <p class="card-text">Hotel ubicado en pleno centro.</p>
       </div>
-      <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
+      <button class="btn btn-primary btn-reserva" data-bs-toggle="popover" title="Promociones"
+        data-bs-content="Consulta las promociones de la temporada">
+        <i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
 
     <div class="card-hotel d-flex flex-column justify-content-center">
-      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">S
+      <img class="img-fluid" src="imagenes/hotel.jpeg" alt="imagen">
       <div class="card-body">
         <h4 class="card-title">Hotel new york</h4>
         <h5 class="card-subtitle text-muted">Estados Unidos.</h5>
         <p class="card-text">Hotel ubicado en pleno centro.</p>
+        <button class="btn btn-outline-success btn-reserva " data-bs-toggle="modal" data-bs-target="#contacto">
+          <i class="fa-solid fa-plus icon"></i>Contacto</button>
       </div>
       <button class="btn btn-primary btn-reserva"><i class="fa-solid fa-circle-plus icon"></i>Reservar</button>
     </div>
-  </div>
+    <!--MODAL -->
+    <div class="modal fade" id="contacto" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
 
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">Contacto con el hotel</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="recipient-name" class="col-form-label">Tu email:</label>
+                <input type="email" class="form-control" id="recipient-name">
+              </div>
+              <div class="mb-3">
+                <label for="message-text" class="col-form-label">Mensaje:</label>
+                <textarea class="form-control" id="message-text"></textarea>
+              </div>
+            </form>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-success">Enviar</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
   <!-- Footer -->
   <footer>
     <div class="row">
@@ -173,7 +257,22 @@
   <!-- Optional JavaScript -->
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    $(function () {
+      $("[data-bs-toggle='tooltip']").tooltip();
+      $("[data-bs-toggle='popover']").popover();
+    })
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {    
+  // Carousel con intervalo
+  var myCarousel = document.querySelector('.carousel')
+  var carousel = new bootstrap.Carousel(myCarousel, {
+    interval: 1000
+  })
+})
 
+  </script>
 </body>
 
 </html>
